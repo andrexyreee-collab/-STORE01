@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>`ム 𝐀𝐍𝐃𝐙 || STORE</title>
+    <style>
+        body { font-family: Arial; padding: 20px; background: #f5f5f5; }
+        .card { background: white; padding: 20px; border-radius: 10px; max-width: 600px; margin: auto; }
+        h1 { text-align: center; }
+        .btn { display: inline-block; background: #007bff; padding: 10px 20px; color: white; border-radius: 8px; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>`ム 𝐀𝐍𝐃𝐙 || STORE</h1>
+
+        <p>Welcome to `ム 𝐀𝐍𝐃𝐙 || STORE — tempatnya all app termurah!</p>
+        <p>Order atau tanya-tanya? Klik tombol di bawah:</p>
+
+        <a class="btn" href="https://wa.me/6283102781060">WhatsApp</a>
+    </div>
+</body>
+</html>
